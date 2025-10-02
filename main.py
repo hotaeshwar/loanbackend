@@ -105,6 +105,10 @@ origins = [
     "http://localhost:5173",  # Vite default dev server
     "http://127.0.0.1:5173",  # Alternative localhost format
     "http://localhost:3000",  # Common React dev server port (backup)
+    "https://loan.accountsonline.info",  # Production frontend
+    "http://loan.accountsonline.info",   # HTTP version (if needed)
+    "https://accountsonline.info",       # Root domain
+    "http://accountsonline.info",        # HTTP version
 ]
 
 # Add CORS middleware
